@@ -1,0 +1,174 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+	setlocale(0, "");
+	short number;
+	short number1;
+	cout << "Месяца года" << endl << "[ 1 ] Январь" << endl << "[ 2 ] Февраль" << endl << "[ 3 ] Март" << endl << "[ 4 ] Апрель" << endl << "[ 5 ] Май" << endl << "[ 6 ] Июнь" << endl << "[ 7 ] Июль" << endl << "[ 8 ] Август" << endl << "[ 9 ] Сентябрь" << endl << "[ 10 ] Октябрь" << endl << "[ 11 ] Ноябрь" << endl << "[ 12 ] Декабрь" << endl;
+	cout << "Выберите месяц: ";
+	cin >> number;
+	switch (number)
+	{
+	case 1:
+		cout << "[ + ] Выбран месяц “Январь”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " января";
+		}
+		break;
+	case 2:
+		cout << "[ + ] Выбран месяц “Февраль”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " февраля";
+		}
+		break;
+	case 3:
+		cout << "[ + ] Выбран месяц “Март”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " марта";
+		}
+		break;
+	case 4:
+		cout << "[ + ] Выбран месяц “Апрель”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " апреля";
+		}
+		break;
+	case 5:
+		cout << "[ + ] Выбран месяц “Май”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " мая";
+		}
+		break;
+	case 6:
+		cout << "[ + ] Выбран месяц “Июнь”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " июня";
+		}
+		break;
+	case 7:
+		cout << "[ + ] Выбран месяц “Июль”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " июля";
+		}
+		break;
+	case 8:
+		cout << "[ + ] Выбран месяц “Август”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " августа";
+		}
+		break;
+	case 9:
+		cout << "[ + ] Выбран месяц “Сентябрь”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " сентября";
+		}
+		break;
+	case 10:
+		cout << "[ + ] Выбран месяц “Октябрь”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " октября";
+		}
+		break;
+	case 11:
+		cout << "[ + ] Выбран месяц “Ноябрь”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " ноября";
+		}
+		break;
+	case 12:
+		cout << "[ + ] Выбран месяц “Декабрь”" << endl;
+		cout << "[ + ] Выберите день месяца: ";
+		cin >> number1;
+		if (number1 <= 0 or number1 > 31)
+		{
+			cout << "[ + ] Не правильно введено число!";
+		}
+		else
+		{
+			cout << "[ + ] Календарь: " << number1 << " декабря";
+		}
+		break;
+		if (number < 1 or number > 12)
+		{
+			cout << "[ + ] Не правильно введен номер месяца!";
+		}
+	}
+}
